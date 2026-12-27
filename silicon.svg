@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+  <defs>
+    <radialGradient id="board" cx="75%" cy="52%" r="59%"><stop stop-color="#1b3761"/><stop offset="1" stop-color="#091323"/></radialGradient>
+    <linearGradient id="die" x2="1" y2="1"><stop stop-color="#216379"/><stop offset="1" stop-color="#0a172f"/></linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#88b8ef" opacity=".25"/></pattern>
+    <clipPath id="frame"><rect width="1000" height="260" rx="18"/></clipPath>
+    <linearGradient id="fade"><stop stop-color="#091323"/><stop offset="1" stop-color="#091323" stop-opacity="0"/></linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="260" fill="url(#board)"/>
+    <rect x="485" width="515" height="260" fill="url(#dots)"/>
+    <g fill="none" stroke-width="1.6" opacity=".75">
+    <path d="M684 88l-124 -62h-28l-80 -40" stroke="#4777ad"/><circle cx="532" cy="26" r="3" fill="#4777ad"/>
+    <path d="M669 94l-110 -55h-37l-80 -40" stroke="#45dbd2"/><circle cx="522" cy="39" r="3" fill="#45dbd2"/>
+    <path d="M654 100l-96 -48h-46l-80 -40" stroke="#376689"/><circle cx="512" cy="52" r="3" fill="#376689"/>
+    <path d="M639 106l-82 -41h-55l-80 -40" stroke="#a391ff"/><circle cx="502" cy="65" r="3" fill="#a391ff"/>
+    <path d="M624 112l-68 -34h-64l-80 -40" stroke="#435c85"/><circle cx="492" cy="78" r="3" fill="#435c85"/>
+    <path d="M609 118l-54 -27h-73l-80 -40" stroke="#48aabd"/><circle cx="482" cy="91" r="3" fill="#48aabd"/>
+    <path d="M684 194l-124 62h-28l-80 40" stroke="#4777ad"/><circle cx="532" cy="256" r="3" fill="#4777ad"/>
+    <path d="M669 188l-110 55h-37l-80 40" stroke="#45dbd2"/><circle cx="522" cy="243" r="3" fill="#45dbd2"/>
+    <path d="M654 182l-96 48h-46l-80 40" stroke="#376689"/><circle cx="512" cy="230" r="3" fill="#376689"/>
+    <path d="M639 176l-82 41h-55l-80 40" stroke="#a391ff"/><circle cx="502" cy="217" r="3" fill="#a391ff"/>
+    <path d="M624 170l-68 34h-64l-80 40" stroke="#435c85"/><circle cx="492" cy="204" r="3" fill="#435c85"/>
+    <path d="M609 164l-54 27h-73l-80 40" stroke="#48aabd"/><circle cx="482" cy="191" r="3" fill="#48aabd"/>
+    <path d="M816 88l124 -62h28l80 -40" stroke="#4777ad"/><circle cx="968" cy="26" r="3" fill="#4777ad"/>
+    <path d="M831 94l110 -55h37l80 -40" stroke="#45dbd2"/><circle cx="978" cy="39" r="3" fill="#45dbd2"/>
+    <path d="M846 100l96 -48h46l80 -40" stroke="#376689"/><circle cx="988" cy="52" r="3" fill="#376689"/>
+    <path d="M861 106l82 -41h55l80 -40" stroke="#a391ff"/><circle cx="998" cy="65" r="3" fill="#a391ff"/>
+    <path d="M876 112l68 -34h64l80 -40" stroke="#435c85"/><circle cx="1008" cy="78" r="3" fill="#435c85"/>
+    <path d="M891 118l54 -27h73l80 -40" stroke="#48aabd"/><circle cx="1018" cy="91" r="3" fill="#48aabd"/>
+    <path d="M816 194l124 62h28l80 40" stroke="#4777ad"/><circle cx="968" cy="256" r="3" fill="#4777ad"/>
+    <path d="M831 188l110 55h37l80 40" stroke="#45dbd2"/><circle cx="978" cy="243" r="3" fill="#45dbd2"/>
+    <path d="M846 182l96 48h46l80 40" stroke="#376689"/><circle cx="988" cy="230" r="3" fill="#376689"/>
+    <path d="M861 176l82 41h55l80 40" stroke="#a391ff"/><circle cx="998" cy="217" r="3" fill="#a391ff"/>
+    <path d="M876 170l68 34h64l80 40" stroke="#435c85"/><circle cx="1008" cy="204" r="3" fill="#435c85"/>
+    <path d="M891 164l54 27h73l80 40" stroke="#48aabd"/><circle cx="1018" cy="191" r="3" fill="#48aabd"/>
+    </g>
+    <g transform="translate(750 171)" stroke="#538dd3" stroke-width="2">
+      <path d="M-115 0v14L0 72l115-58V0" fill="#0c1b34"/>
+      <path d="M0 58v14" />
+      <path d="M-115 0 0-58 115 0 0 58Z" fill="#112e50"/>
+      <path d="M-101 0 0-51 101 0 0 51Z" fill="none" opacity=".5"/>
+      <path d="M12 58v8m-24 -8v8"/>
+      <path d="M22 53v8m-44 -8v8"/>
+      <path d="M32 48v8m-64 -8v8"/>
+      <path d="M42 43v8m-84 -8v8"/>
+      <path d="M52 38v8m-104 -8v8"/>
+      <path d="M62 33v8m-124 -8v8"/>
+      <path d="M72 28v8m-144 -8v8"/>
+      <path d="M82 23v8m-164 -8v8"/>
+      <path d="M92 18v8m-184 -8v8"/>
+      <path d="M102 13v8m-204 -8v8"/>
+    </g>
+    <g transform="translate(750 137)" stroke="#9580ff" stroke-width="2">
+      <path d="M-115 0v14L0 72l115-58V0" fill="#0c1b34"/>
+      <path d="M0 58v14" />
+      <path d="M-115 0 0-58 115 0 0 58Z" fill="#163962"/>
+      <path d="M-101 0 0-51 101 0 0 51Z" fill="none" opacity=".5"/>
+      <path d="M12 58v8m-24 -8v8"/>
+      <path d="M22 53v8m-44 -8v8"/>
+      <path d="M32 48v8m-64 -8v8"/>
+      <path d="M42 43v8m-84 -8v8"/>
+      <path d="M52 38v8m-104 -8v8"/>
+      <path d="M62 33v8m-124 -8v8"/>
+      <path d="M72 28v8m-144 -8v8"/>
+      <path d="M82 23v8m-164 -8v8"/>
+      <path d="M92 18v8m-184 -8v8"/>
+      <path d="M102 13v8m-204 -8v8"/>
+    </g>
+    <g transform="translate(750 99)" stroke="#5bf7dc" stroke-width="2">
+      <path d="M-115 0v14L0 72l115-58V0" fill="#0c1b34"/>
+      <path d="M0 58v14" />
+      <path d="M-115 0 0-58 115 0 0 58Z" fill="url(#die)"/>
+      <path d="M-101 0 0-51 101 0 0 51Z" fill="none" opacity=".5"/>
+      <path d="M12 58v8m-24 -8v8"/>
+      <path d="M22 53v8m-44 -8v8"/>
+      <path d="M32 48v8m-64 -8v8"/>
+      <path d="M42 43v8m-84 -8v8"/>
+      <path d="M52 38v8m-104 -8v8"/>
+      <path d="M62 33v8m-124 -8v8"/>
+      <path d="M72 28v8m-144 -8v8"/>
+      <path d="M82 23v8m-164 -8v8"/>
+      <path d="M92 18v8m-184 -8v8"/>
+      <path d="M102 13v8m-204 -8v8"/>
+    </g>
+    <g transform="matrix(1 .5 -1 .5 750 99)" fill="none" stroke="#affff0" stroke-width="7" stroke-linejoin="bevel">
+      <path d="M-33 0V-20H-13L-7-14V-6L-13 0H-33V20H-12L-5 13V6L-12 0M7-23V23M34-21 9 0 34 21"/>
+    </g>
+  </g>
+  <rect x="18" width="487" height="260" fill="#091323"/>
+  <rect x="505" width="88" height="260" fill="url(#fade)"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <path d="M50 45l10 9-10 9m16 0h14" fill="none" stroke="#56efd6" stroke-width="4"/>
+    <text x="97" y="61" font-family="monospace" font-size="20" letter-spacing="2" fill="#62edda">bilalawaiskhan</text>
+    <text x="44" y="156" font-size="90" font-weight="700" letter-spacing="-4" fill="#f3f7ff">Bilal Khan</text>
+    <text x="50" y="212" font-size="26" fill="#c0d4ed">Full-stack · Machine learning · Systems</text>
+  </g>
+</svg>

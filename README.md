@@ -1,4 +1,4 @@
-![Bilal Khan, computer science student. A football tactics board illustrates a passing sequence.](pitch.svg)
+![Bilal Khan — Full-stack development, machine learning and systems.](silicon.svg)
 
 I’m Bilal, a computer science student who likes working across the stack. I design interfaces, build APIs and databases, and train machine learning models. I also use C++ to explore how splitting a problem across processors changes performance.
 
