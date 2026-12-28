@@ -43,3 +43,8 @@ I like starting with a question someone might actually ask, then figuring out wh
 **How quickly can a dashboard flag a change in vital signs?** Our project streams readings from simulated patients, explains alerts and measures detection delays, false alarms and missed events.
 
 `Python` `Apache Kafka` `MongoDB`
+
+## Certifications
+
+- **Claude Code in Action** — Claude Academy · Course completion badge, December 22, 2026 · [Verify badge](https://academy.claude.com/verify/1553ca7b765c32d64d80b9c234a88b61)
+- **Beyond the Prompt** — Microsoft Learn Student Ambassadors & Paranine · Certificate of participation
