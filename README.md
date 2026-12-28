@@ -29,3 +29,17 @@ I like starting with a question someone might actually ask, then figuring out wh
 **Who makes the starting eleven?** I use historical match data to test player point predictions. A separate optimizer takes your projections and picks a 15-player squad and starting XI within the budget and squad rules.
 
 `Python` `XGBoost` `SciPy` `Next.js`
+
+## Collaborative projects
+
+### [Matchify](https://github.com/hamzaazeem10/matchifyy) · Air University final-year project
+
+**Where can we play tonight?** Our team built a platform where players can find indoor courts, pay for bookings and join tournaments. Facility owners can manage time slots and see demand forecasts.
+
+`TypeScript` `React Native` `PostgreSQL` `FastAPI`
+
+### [VitalWatch](https://github.com/muhmmadalikhan94/vitalwatch) · Stream processing
+
+**How quickly can a dashboard flag a change in vital signs?** Our project streams readings from simulated patients, explains alerts and measures detection delays, false alarms and missed events.
+
+`Python` `Apache Kafka` `MongoDB`
